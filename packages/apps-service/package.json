@@ -31,6 +31,11 @@
     "url": "https://github.com/1-Platform/one-platform/issues"
   },
   "homepage": "https://github.com/1-Platform/one-platform#readme",
+  "config": {
+    "mongodbMemoryServer": {
+      "version": "7.0.24"
+    }
+  },
   "devDependencies": {
     "@types/dotenv-safe": "^8.1.2",
     "@types/jest": "^27.4.1",
@@ -47,7 +52,7 @@
     "eslint-plugin-jest": "^25.2.2",
     "eslint-plugin-prettier": "^4.0.0",
     "jest": "^27.5.1",
-    "mongodb-memory-server": "^8.4.2",
+    "mongodb-memory-server": "9.5.0",
     "nodemon": "^3.1.14",
     "rimraf": "^3.0.2",
     "ts-jest": "^27.1.4",

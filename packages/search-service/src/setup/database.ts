@@ -4,6 +4,9 @@ import logger from '../lib/logger';
 /* App Imports */
 import { MONGO_URL } from './env';
 
+// Preserve Mongoose 5 filter behavior when a filter contains fields outside the schema.
+mongoose.set('strictQuery', false);
+
 /* Retry connection */
 const connectWithRetry = async () => mongoose.connect(
   MONGO_URL,

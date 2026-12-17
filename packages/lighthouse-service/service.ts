@@ -36,6 +36,9 @@ mongoose.plugin((schema: any) => {
   return schemaConfig;
 });
 
+// Preserve Mongoose 5 filter behavior when a filter contains fields outside the schema.
+mongoose.set('strictQuery', false);
+
 /* Establishing mongodb connection */
 const dbCredentials = process.env.DB_USER && process.env.DB_PASSWORD
   ? `${process.env.DB_USER}:${process.env.DB_PASSWORD}@`
